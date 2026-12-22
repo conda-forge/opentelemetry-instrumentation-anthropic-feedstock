@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-anthropic
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_anthropic-${{ version }}.tar.gz
-  sha256: 3e4e4b12db9c96cb0970ea96ee5fefc64b42f6a894017795d0ffdd60c16be183
+  sha256: 71f3c94abdb88f99507ed3bbbf2d5214e8167bde85df2e5ca312a1a9f4f79b26
 
 build:
   number: 0
